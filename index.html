@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LR5EG43BMG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LR5EG43BMG');
+</script>
     <!-- Swiper CSS -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <meta charset="UTF-8">
@@ -184,6 +193,20 @@
 
         
     </main>
+    <script>
+let visitas = localStorage.getItem("visitas");
+
+if(visitas == null){
+    visitas = 0;
+}
+
+visitas++;
+
+localStorage.setItem("visitas", visitas);
+
+document.write("Visitas: " + visitas);
+</script>
+
 
     <footer>
         <div class="container">
@@ -196,16 +219,18 @@
                 </div>
                 <div class="footer-col">
                     <h4>Ubicación</h4>
+                    <<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15178.8454147198!2d-92.93033655298589!3d17.99216132802681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85edd83c6ba3fb2b%3A0x6abd4f59f81bdffa!2sCentro%20Delegacion%20Seis%2C%2086000%20Villahermosa%2C%20Tab.!5e0!3m2!1ses-419!2smx!4v1780533272705!5m2!1ses-419!2smx" width="300" height="225" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     <p>Villahermosa, Tabasco</p>
                     <p>México, CP 86000</p>
-                    <a href="#">Ver en Google Maps</a>
+                    <a href="https://maps.app.goo.gl/13csWcUD5x3Sexg87">Ver en Google Maps</a>
                 </div>
                 <div class="footer-col">
                     <h4>Enlaces Rápidos</h4>
                     <ul>
-                        <li><a href="#">Tipos de Flores</a></li>
-                        <li><a href="#">Cuidados Básicos</a></li>
-                        <li><a href="#">Pedidos Especiales</a></li>
+                        <li><a href="https://wa.me/529331192249?text=Hola,%20me%20gustaría%20recibir%20información%20sobre%20sus%20productos%20o%20servicios." target="_blank">
+                        WhatsApp</a></li>
+                        <li><a href="https://www.instagram.com/_jessphz?igsh=cndpbWs4M213ZXRo&utm_source=qr">Instagram</a></li>
+                        <li><a href="https://www.tiktok.com/@jessiph0?_r=1&_t=ZS-96t9VtNvfxH">TikTok</a></li>
                     </ul>
                 </div>
             </div>
